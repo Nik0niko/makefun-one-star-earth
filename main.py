@@ -9,9 +9,10 @@ no randomness. The text is fixed in this file.
 import os
 
 ENTRY = (
-    "The hotel advertised 'blue planet with free oxygen,' but the Wi-Fi was "
-    "weak, the locals kept asking me for my star sign, and check-out took "
-    "4.5 billion years. Would not return."
+    "The listing advertised \"blue planet with free oxygen,\" but "
+    "interstellar roaming had a four-light-year lag, the locals kept asking "
+    "me for my star sign, and check-out took 4.5 billion years. Worst "
+    "layover in the Milky Way; would not return."
 )
 
 
